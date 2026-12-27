@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Marvel en orden</title>
+<meta name="claude:search" content="Guía interactiva en español del Universo Cinematográfico de Marvel y las sagas X-Men y Spider-Man: 81 películas, series y especiales que se ordenan por estreno, por historia o por orden recomendado. Cada portada ilustrada abre una ficha con sinopsis, conexiones con spoilers ocultos, plataforma y edad en España. Se marcan los vistos y se puede filtrar. Cronología Marvel, guía de visionado, watch order MCU, UCM.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Las películas y series de Marvel en orden de estreno, de historia y recomendado, con sinopsis, tráileres, plataformas y edades en España.">
+<meta property="og:title" content="Marvel en orden">
+<meta property="og:description" content="Guía interactiva para saber en qué orden ver Marvel, sin spoilers si no quieres.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="estilo.css"></head><body>
+<header>
+ <div class="ancho cab">
+  <div><h1>Marvel en orden</h1>
+  <p>Todas las películas y series del Universo Cinematográfico de Marvel, con las sagas de X-Men y Spider-Man. Elige cómo ordenarlas y pulsa una portada para ver de qué va, qué enlaza con qué y dónde verla en España.</p>
+  <a class="bot" id="empezar" href="#iron-man">Empezar por la primera</a></div>
+  <div id="abanico"></div>
+ </div>
+</header>
+<nav aria-label="Orden y filtros"><div class="ancho">
+ <div class="orden" role="group" aria-label="Orden">
+  <button id="o-estreno" data-o="estreno">Estreno</button><button id="o-historia" data-o="historia">Historia</button><button id="o-recomendado" data-o="recomendado">Recomendado</button>
+ </div>
+ <button id="abrefiltros" aria-expanded="false" aria-controls="filtros">Filtros</button>
+ <div id="progreso"><span></span><i><b></b></i></div>
+ <div id="filtros">
+  <label>Buscar<input id="busca" type="search" placeholder="Título"></label>
+  <label>Saga<select id="saga"><option value="">Todas</option><option value="UCM">Universo de Marvel (UCM)</option><option>X-Men</option><option>Spider-Man anteriores</option></select></label>
+  <label>Tipo<select id="tipo"><option value="">Todo</option><option>Película</option><option>Serie</option><option>Especial</option></select></label>
+  <label>Dónde<select id="donde"><option value="">Cualquiera</option></select></label>
+  <label>Edad<select id="edad"><option value="">Todas</option><option value="7">Hasta 7 años</option><option value="12">Hasta 12 años</option><option value="14">Hasta 14 años</option><option value="16">Hasta 16 años</option></select></label>
+  <label>Ver<select id="nivel"><option value="">Todo</option><option value="1">Solo lo imprescindible</option><option value="z">Lista de Disney+ para Doomsday</option><option value="p">Lo que me falta</option></select></label>
+  <button id="limpiar">Quitar filtros</button>
+ </div></div></nav>
+<main class="ancho"><p id="explica"></p>
+ <div id="spo"><span>Las conexiones entre títulos cuentan finales. Están ocultas hasta que las abras en cada ficha.</span><button id="todos" aria-pressed="false"></button></div>
+ <div id="confirma" hidden><strong>Vas a destapar los spoilers de los <span id="ntot"></span> títulos.</strong><span>Incluyen los estrenos de 2026.</span><button id="si">Sí, mostrarlos</button><button id="no">Mejor no</button></div>
+ <div id="lista" aria-live="polite"></div></main>
+<footer><div class="ancho">
+ <h2>Qué debes saber de estos datos</h2>
+ <div class="notas">
+ <p><strong>Portadas.</strong> Son ilustraciones propias, no los carteles oficiales. Los carteles pertenecen a Marvel, Disney y Sony. En cada ficha puedes poner tu propia imagen, que se guarda solo en tu navegador.</p>
+ <p><strong>Plataformas y edades.</strong> Son de España y se consultaron el 27 de diciembre de 2026 en JustWatch, Disney+ y eCartelera. Cada ficha indica la fecha de su dato, porque algunas llevaban semanas sin actualizarse. Cambian a menudo.</p>
+ <p><strong>Tráileres.</strong> Se abren en YouTube. Casi todos son de los canales de Marvel, Disney, Sony o 20th Century. En cinco películas antiguas no encontramos el tráiler en el canal del estudio y enlazamos el de Rotten Tomatoes Classic Trailers.</p>
+ <p><strong>Edad.</strong> Es la que muestra la plataforma o la guía consultada y puede no coincidir con la calificación de cine.</p>
+ <p><strong>Órdenes.</strong> Las fechas son del estreno original en EE. UU. El orden de la historia sigue la cronología recopilada en Wikipedia. El recomendado es una propuesta de esta web, no de Marvel.</p>
+ <p><strong>Qué incluye.</strong> Películas de Marvel Studios, series y especiales de Disney+, las 13 películas de la saga X-Men y las 5 de Spider-Man anteriores. No están las series antiguas de ABC y Netflix, los cortos One-Shot, la animación de X-Men y del Spider-Verse ni Venom y sus derivadas.</p>
+ <p><strong>Web de aficionados.</strong> No tiene relación con Marvel ni con Disney.</p></div></div></footer>
+<dialog id="ficha" aria-labelledby="f-t"></dialog>
+<script src="datos.js"></script><script src="portadas.js"></script><script src="app.js"></script>
+</body></html>
